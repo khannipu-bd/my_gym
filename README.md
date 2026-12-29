@@ -13,5 +13,5 @@
 
 ## 🛠️ ডেভেলপমেন্ট টুলস
 - **IDE:** Android Studio
-- **Language:** Kotlin / Java
+- **Language:** Dart
 - **Frontend (Landing Page):** HTML5, Tailwind CSS
