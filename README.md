@@ -1,17 +1,27 @@
-# 🏋️‍♂️ My Gym App - Android Application
+# 🏋️‍♂️ My Gym App
 
-এটি একটি আধুনিক এবং ইউজার-ফ্রেন্ডলি অ্যান্ড্রয়েড ফিটনেস অ্যাপ্লিকেশন। যা ইউজারদের প্রতিদিনের ওয়ার্কআউট ট্র্যাকিং, ডায়েট প্ল্যান মেইনটেইন এবং ফিটনেস গোল অর্জনে সাহায্য করবে।
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Landing Page](https://img.shields.io/badge/Landing%20Page-HTML5%20%7C%20Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 
-## ✨ মূল ফিচারসমূহ (Features)
-- **ডেইলি ওয়ার্কআউট প্ল্যান:** বিভিন্ন লেভেলের কাস্টমাইজড এক্সারসাইজ গাইড।
-- **ডায়েট ট্র্যাকার:** বডি ওয়েট অনুযায়ী ক্যালরি কাউন্টার।
+A modern, user-centric Android fitness application built to streamline daily workout tracking, personalized diet management, and fitness goal progression.
+
+## 🌐 Live Landing Page & Download
+Explore the app overview and download the latest build from the official landing page:  
+**[My Gym App — Official Landing Page](https://khannipu-bd.github.io/my-gym/)**
+
+## ✨ Key Features
+- **Level-Based Workout Plans:** Structured daily exercise routines tailored to different fitness levels.
+- **Weight-Calibrated Diet & Calorie Tracker:** Dynamic daily calorie counting and meal tracking based on the user's body weight.
+- **Fitness Goal Tracking:** Streamlined progress monitoring to keep users consistent and aligned with their targets.
+- **Clean, Intuitive UI:** Designed for fast, frictionless daily logging on Android devices.
 
 
-## 🌐 লাইভ ল্যান্ডিং পেজ
-আমাদের অ্যাপটি ডাউনলোড করতে এবং বিস্তারিত জানতে ভিজিট করুন:  
-👉 [https://khannipu-bd.github.io/my-gym/](https://khannipu-bd.github.io/my-gym/)
+## 🛠️ Tech Stack & Tools
 
-## 🛠️ ডেভেলপমেন্ট টুলস
-- **IDE:** Android Studio
-- **Language:** Dart
-- **Frontend (Landing Page):** HTML5, Tailwind CSS
+| Layer | Technology |
+| :--- | :--- |
+| **Target Platform** | Android |
+| **Core Language** | Dart |
+| **IDE** | Android Studio |
+| **Web Landing Page** | HTML5, Tailwind CSS |
